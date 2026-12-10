@@ -8,6 +8,7 @@ export default {
     { name: 'hero', title: 'ヒーロー' },
     { name: 'ticker', title: 'ティッカー' },
     { name: 'products', title: '商品セクション' },
+    { name: 'books', title: '本棚' },
     { name: 'community', title: 'コミュニティ' },
     { name: 'footer', title: 'フッター' },
   ],
@@ -93,6 +94,28 @@ export default {
       type: 'string',
       group: 'products',
       description: '例: 全アイテムを見る',
+    },
+    // 本棚
+    {
+      name: 'booksTitle',
+      title: '本棚：タイトル',
+      type: 'string',
+      group: 'books',
+      description: '例: 定時で帰る\n心がまえをくれた本（改行は\\nで）',
+    },
+    {
+      name: 'booksLead',
+      title: '本棚：リード文',
+      type: 'text',
+      rows: 3,
+      group: 'books',
+    },
+    {
+      name: 'booksNote',
+      title: '本棚：広告表記',
+      type: 'string',
+      group: 'books',
+      description: 'アフィリエイトを含む旨の表記（ステマ規制対応のため消さないでください）',
     },
     // コミュニティ
     {
